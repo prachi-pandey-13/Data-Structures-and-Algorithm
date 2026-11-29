@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Memoization
 |  |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1020-number-of-enclaves) |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
 |  |
@@ -407,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Graph Coloring
@@ -444,5 +449,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
