@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1631-path-with-minimum-effort) |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0802-find-eventual-safe-states) |
