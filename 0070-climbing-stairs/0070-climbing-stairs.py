@@ -16,11 +16,22 @@ class Solution:
         #     return dp[index]
         # return func(n, dp)
 
-        # TABULIZATION
-        dp = [-1]*(n+1)
-        dp[0] = 1
-        if n >= 1:
-            dp[1] = 1
+        # # TABULIZATION
+        # dp = [-1]*(n+1)
+        # dp[0] = 1
+        # if n >= 1:
+        #     dp[1] = 1
+        # for index in range(2, n+1):
+        #     dp[index] = dp[index-1] + dp[index-2]
+        # return dp[n]
+
+        # TABULIZATION WITH SPACE OPTIMIZATION
+        if n == 0:
+            return 1
+        prev = 1
+        prev2 = 1
         for index in range(2, n+1):
-            dp[index] = dp[index-1] + dp[index-2]
-        return dp[n]
+            curr = prev + prev2
+            prev2 = prev
+            prev = curr
+        return prev
