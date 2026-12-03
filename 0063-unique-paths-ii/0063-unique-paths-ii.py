@@ -40,27 +40,58 @@ class Solution:
 
     # Tabulization
     
+    # def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
+    #     m = len(obstacleGrid)
+    #     n = len(obstacleGrid[0])
+    #     dp = [[-1 for _ in range(n)] for _ in range(m)]
+    #     if obstacleGrid[0][0] == 1:
+    #         return 0
+    #     dp[0][0] = 1
+    #     for i in range(m):
+    #         for j in range(n):
+    #             if i == 0 and j == 0:
+    #                 continue
+    #             if obstacleGrid[i][j] == 1:
+    #                 dp[i][j] = 0
+    #                 continue
+    #             if i > 0:
+    #                 up = dp[i-1][j]
+    #             else:
+    #                 up = 0
+    #             if j > 0:
+    #                 left = dp[i][j-1]
+    #             else:
+    #                 left = 0
+    #             dp[i][j] = up + left
+    #     return dp[m-1][n-1]
+    
+    # Tabulation with space optimization
     def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
         m = len(obstacleGrid)
         n = len(obstacleGrid[0])
-        dp = [[-1 for _ in range(n)] for _ in range(m)]
-        if obstacleGrid[0][0] == 1:
-            return 0
-        dp[0][0] = 1
+        prev = [0]*n
         for i in range(m):
+            curr = [0]*n
             for j in range(n):
                 if i == 0 and j == 0:
+                    if obstacleGrid[0][0] == 1:
+                        return 0
+                    curr[0] = 1
                     continue
+                    
                 if obstacleGrid[i][j] == 1:
-                    dp[i][j] = 0
+                    curr[j] = 0
                     continue
                 if i > 0:
-                    up = dp[i-1][j]
+                    up = prev[j]
                 else:
                     up = 0
                 if j > 0:
-                    left = dp[i][j-1]
+                    left = curr[j-1]
                 else:
                     left = 0
-                dp[i][j] = up + left
-        return dp[m-1][n-1]
+                curr[j] = up + left
+            prev = curr.copy()
+        return prev[n-1]
+
+
