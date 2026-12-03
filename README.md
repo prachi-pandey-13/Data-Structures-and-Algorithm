@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0200-number-of-islands) |
+| [0213-house-robber-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0268-missing-number) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
