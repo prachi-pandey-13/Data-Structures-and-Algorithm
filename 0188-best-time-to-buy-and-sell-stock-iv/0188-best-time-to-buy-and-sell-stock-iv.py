@@ -1,28 +1,36 @@
-
 class Solution:
-    def func(self, index, buy, limit, prices, dp):
-        if index == len(prices) or limit == 0:
-            return 0
-
-        if dp[index][buy][limit] != -1:
-            return dp[index][buy][limit]
-
-        if buy == 1:
-            buy_p = -prices[index] + self.func(index+1, 0, limit, prices, dp)
-            not_buy = self.func(index+1, 1, limit, prices, dp)
-            profit = max(buy_p, not_buy)
-
-        else:
-            sell = prices[index] + self.func(index+1, 1, limit-1, prices, dp)
-            not_sell = self.func(index+1, 0, limit, prices, dp)
-            profit = max(sell, not_sell)
-
-        dp[index][buy][limit] = profit
-        return dp[index][buy][limit]
-
     def maxProfit(self, k: int, prices: list[int]) -> int:
         n = len(prices)
 
-        dp = [[[-1 for _ in range(k+1)] for _ in range(2)] for _ in range(n)]
+        dp = [[[-1 for _ in range(k+1)] for _ in range(2)] for _ in range(n+1)]
 
-        return self.func(0, 1, k, prices, dp)
+        # Base case: No days left
+        for buy in range(2):
+            for limit in range(k+1):
+                dp[n][buy][limit] = 0
+
+        # Base case: No transactions left
+        for index in range(n+1):
+            for buy in range(2):
+                dp[index][buy][0] = 0
+
+        # Tabulation
+        for index in range(n-1, -1, -1):
+            for buy in range(2):
+                for limit in range(1, k+1):
+
+                    if buy == 1:
+                        buyp = -prices[index] + dp[index+1][0][limit]
+                        not_buy = dp[index+1][1][limit]
+
+                        profit = max(buyp, not_buy)
+
+                    else:
+                        sell = prices[index] + dp[index+1][1][limit-1]
+                        not_sell = dp[index+1][0][limit]
+
+                        profit = max(sell, not_sell)
+
+                    dp[index][buy][limit] = profit
+
+        return dp[0][1][k]
