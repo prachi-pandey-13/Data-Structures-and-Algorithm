@@ -2,35 +2,28 @@ class Solution:
     def maxProfit(self, k: int, prices: list[int]) -> int:
         n = len(prices)
 
-        dp = [[[-1 for _ in range(k+1)] for _ in range(2)] for _ in range(n+1)]
+        ahead = [[0 for _ in range(k+1)] for _ in range(2)]
 
-        # Base case: No days left
-        for buy in range(2):
-            for limit in range(k+1):
-                dp[n][buy][limit] = 0
-
-        # Base case: No transactions left
-        for index in range(n+1):
-            for buy in range(2):
-                dp[index][buy][0] = 0
-
-        # Tabulation
         for index in range(n-1, -1, -1):
+            curr = [[0 for _ in range(k+1)] for _ in range(2)]
+
             for buy in range(2):
                 for limit in range(1, k+1):
 
                     if buy == 1:
-                        buyp = -prices[index] + dp[index+1][0][limit]
-                        not_buy = dp[index+1][1][limit]
+                        buyp = -prices[index] + ahead[0][limit]
+                        not_buy = ahead[1][limit]
 
                         profit = max(buyp, not_buy)
 
                     else:
-                        sell = prices[index] + dp[index+1][1][limit-1]
-                        not_sell = dp[index+1][0][limit]
+                        sell = prices[index] + ahead[1][limit-1]
+                        not_sell = ahead[0][limit]
 
                         profit = max(sell, not_sell)
 
-                    dp[index][buy][limit] = profit
+                    curr[buy][limit] = profit
 
-        return dp[0][1][k]
+            ahead = curr
+
+        return ahead[1][k]
