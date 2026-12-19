@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
+| [1143-longest-common-subsequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1463-cherry-pickup-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1143-longest-common-subsequence) |
 | [1903-largest-odd-number-in-string](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 ## Bracket Sequences
 |  |
@@ -505,4 +507,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0062-unique-paths) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
