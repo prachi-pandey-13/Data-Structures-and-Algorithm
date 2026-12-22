@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1463-cherry-pickup-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1903-largest-odd-number-in-string](https://github.com/prachi-pandey-13/Data-Structures-and-Algorithm/tree/master/1903-largest-odd-number-in-string) |
 ## Bracket Sequences
 |  |
